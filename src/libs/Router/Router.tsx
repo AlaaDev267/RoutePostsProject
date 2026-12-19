@@ -24,7 +24,8 @@ import MyPosts from "../../pages/MyPosts/MyPosts.tsx";
 
 //--------------------------------------------------------------------------------------///
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+  [
   {
     path: "/",
     element:<AuthProductRoutes>  <LandingPage /></AuthProductRoutes> ,
@@ -116,6 +117,11 @@ const router = createBrowserRouter([
     },
   ],
 }
-])
+],
+  {
+  basename: "/RoutePostsProject"
+}
+
+)
 
 export default router;
