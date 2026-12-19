@@ -1,0 +1,105 @@
+
+
+/*use tailwind css*/
+@import "tailwindcss";
+/*use hero ui  */
+@import "@heroui/styles";
+
+
+
+
+:root {
+
+  /* Brand Colors */
+  --primary:#103694 ;
+  --secondary: #0F172B;
+  --accent: #788391;
+
+  /* Background Colors */
+  --bg-main:#F0F2F5 ;
+  --bg-card:#F2F6FF ;
+  --bg-white:#FFFFFF;
+
+    --color-slate-50: oklch(98.4% .003 247.858);
+    --color-slate-100: oklch(96.8% .007 247.896);
+    --color-slate-200: oklch(92.9% .013 255.508);
+    --color-slate-300: oklch(86.9% .022 252.894);
+    --color-slate-400: oklch(70.4% .04 256.788);
+    --color-slate-500: oklch(55.4% .046 257.417);
+    --color-slate-600: oklch(44.6% .043 257.281);
+    --color-slate-700: oklch(37.2% .044 257.287);
+    --color-slate-800: oklch(27.9% .041 260.031);
+    --color-slate-900: oklch(20.8% .042 265.755);
+    --color-slate-950: oklch(12.9% .042 264.695);
+
+}
+
+
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus,
+.input:autofill,
+.input:autofill:hover,
+.input:autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--color-slate-50) inset !important;
+  box-shadow: 0 0 0 1000px var(--color-slate-50) inset !important;
+  -webkit-text-fill-color: var(--color-slate-700) !important;
+}
+
+@layer components {
+  /* Base skeleton styles */
+  .skeleton {
+    @apply bg-gray-400;
+  }
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  background-color: #f0f2f5;
+}
+
+
+
+
+body{
+  font-family:  "Cairo", sans-serif; ;
+}
+
+/*classes */
+.bg-main{
+  background-color: var(--bg-main);
+}
+
+.primary-bg{
+  background-color: var(--primary);
+}
+.primary-text {
+  color: var(--primary);
+}
+
+.secondary-text{
+  color: var(--secondary);
+}
+.text-accent{
+  color: var(--accent);
+}
+.bg-card{
+  background-color: var(--bg-card);
+}
+.bg-main{
+  background-color: var(--bg-main);
+}
+
+.bg-slate-200{
+  background-color: var(--color-slate-200);
+}
+.border-color{
+  border: 1px solid  #c9d5ff;;
+}
+.bg-slate-900{
+  background-color: var(--color-slate-900);
+}
